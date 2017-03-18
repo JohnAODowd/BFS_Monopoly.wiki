@@ -43,8 +43,8 @@ Private Join -> Used for joining a game
 Public Join -> No gID is needed when joining a public game, as you're put in a random public game.
 
 	{  
-    	"name"		: "Joiner1",
-    	"request"	: "JOIN"
+    "name"		: "Joiner1",
+    "request"	: "JOIN"
 	}
 
 Figurine selection -> used to select a figurine:
