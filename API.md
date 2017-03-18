@@ -50,18 +50,18 @@ Public Join -> No gID is needed when joining a public game, as you're put in a r
 Figurine selection -> used to select a figurine:
 
 	{  
-        "uID"		: "13a8ba65a19ec410fa3fd7e585e7b924274458966b8d726b3837adcdab862b4d",
-        "gID"		: "11c5d71aa790cc4ab0da3cdf8e91972f6e35c400fac8b03d6852e06c2573206d",
-        "request"	: "FIGURINE",
-        "figurine"	: "IRON"
+    "uID"		: "13a8ba65a19ec410fa3fd7e585e7b924274458966b8d726b3837adcdab862b4d",
+    "gID"		: "11c5d71aa790cc4ab0da3cdf8e91972f6e35c400fac8b03d6852e06c2573206d",
+    "request"	: "FIGURINE",
+    "figurine"	: "IRON"
 	}
 
 Start -> only the host gets this request, it's used to start a game when theres enough players in the game, changes the game state to PLAYING.
 
 	{  
-        "uID"		: "576278beae513e916efb834554cd23a7acb5d8d2800ed5467fc474add55ee51f",
-        "request"	: "START",
-        "gID"		: "11c5d71aa790cc4ab0da3cdf8e91972f6e35c400fac8b03d6852e06c2573206d"
+    "uID"		: "576278beae513e916efb834554cd23a7acb5d8d2800ed5467fc474add55ee51f",
+    "request"	: "START",
+    "gID"		: "11c5d71aa790cc4ab0da3cdf8e91972f6e35c400fac8b03d6852e06c2573206d"
 	}
 
 
@@ -78,10 +78,10 @@ Alerts are also used to discern when a player loses, and when the game is over.
 Chat -> a live chat for users to avail of.
 
 	{  
-        "uID"		: "576278beae513e916efb834554cd23a7acb5d8d2800ed5467fc474add55ee51f",
-        "text"		: "🐵",
-        "request"	: "CHAT",
-        "gID"		: "11c5d71aa790cc4ab0da3cdf8e91972f6e35c400fac8b03d6852e06c2573206d"
+    "uID"		: "576278beae513e916efb834554cd23a7acb5d8d2800ed5467fc474add55ee51f",
+    "text"		: "🐵",
+    "request"	: "CHAT",
+    "gID"		: "11c5d71aa790cc4ab0da3cdf8e91972f6e35c400fac8b03d6852e06c2573206d"
 	}
 
 Roll -> used to roll a dice, move, and send the player back their options for the square they moved to.
@@ -95,38 +95,38 @@ Roll -> used to roll a dice, move, and send the player back their options for th
 Buy -> if a player lands on a square they can buy they are given the option to buy it.
 
 	{  
-        "pID"		: "lightBlue1",
-        "gID"		: "10dcf6b0c6aaf92dd850d292c8a91dc9ea8c58bdf7a5144f8fb6ff6a1b45ca34",
-        "request"	: "BUY",
-        "uID"		: "6b62586de9beeb0c2b7c3fafaff38f5bda04e8917462cc9d10881ec6669c53ba"
+    "pID"		: "lightBlue1",
+    "gID"		: "10dcf6b0c6aaf92dd850d292c8a91dc9ea8c58bdf7a5144f8fb6ff6a1b45ca34",
+    "request"	: "BUY",
+    "uID"		: "6b62586de9beeb0c2b7c3fafaff38f5bda04e8917462cc9d10881ec6669c53ba"
 	}
 
 Auction -> a player can also auction a property, this moves the gamee state to AUCTION
 
 	{  
-        "pID"		: "lightBlue1",
-        "request"	: "AUCTION",
-        "uID"		: "2906726542a7ea76ee49db0f2d66b61d6485391ae4c6ba646ce5a5050f82e6ae",
-        "gID"		: "5b56788eef91a5e1acaa898d9710690c7420b40a3f6f6d839cce2450aebddf0f"
+    "pID"		: "lightBlue1",
+    "request"	: "AUCTION",
+    "uID"		: "2906726542a7ea76ee49db0f2d66b61d6485391ae4c6ba646ce5a5050f82e6ae",
+    "gID"		: "5b56788eef91a5e1acaa898d9710690c7420b40a3f6f6d839cce2450aebddf0f"
 	}
 
 
 Mortgage -> players can mortgage properties they own
 
 	{  
-        "request"	: "MORTGAGE",
-        "uID"		: "064b59356678759f689d759699227b7eb5583ff7b071882efee0dd58bb095b6d",
-        "gID"		: "2527d08629ae299a68a80e9342a8515a0e9d75ae02b49e315f0d8bef34ee3229",
-        "pID"		: "lightBlue1"
+    "request"	: "MORTGAGE",
+    "uID"		: "064b59356678759f689d759699227b7eb5583ff7b071882efee0dd58bb095b6d",
+    "gID"		: "2527d08629ae299a68a80e9342a8515a0e9d75ae02b49e315f0d8bef34ee3229",
+    "pID"		: "lightBlue1"
 	}
 
 Pay off mortgage ->
 
 	{  
-        "request"       : "PAYMORT",
-        "uID"           : "064b59356678759f689d759699227b7eb5583ff7b071882efee0dd58bb095b6d",
-        "gID"           : "2527d08629ae299a68a80e9342a8515a0e9d75ae02b49e315f0d8bef34ee3229",
-        "pID"           : "lightBlue1"
+    "request"       : "PAYMORT",
+    "uID"           : "064b59356678759f689d759699227b7eb5583ff7b071882efee0dd58bb095b6d",
+    "gID"           : "2527d08629ae299a68a80e9342a8515a0e9d75ae02b49e315f0d8bef34ee3229",
+    "pID"           : "lightBlue1"
 	}
 
 Build -> used if you want to build a house
@@ -135,7 +135,7 @@ Build -> used if you want to build a house
 	"request" 	: "BUILD",
 	"pID"		: "lightblue1",
 	"uID"		: "064b59356678759f689d759699227b7eb5583ff7b071882efee0dd58bb095b6d",
-        "gID"		: "2527d08629ae299a68a80e9342a8515a0e9d75ae02b49e315f0d8bef34ee3229"
+    "gID"		: "2527d08629ae299a68a80e9342a8515a0e9d75ae02b49e315f0d8bef34ee3229"
 	}
 
 Sell -> used to sell a bulding
@@ -144,23 +144,23 @@ Sell -> used to sell a bulding
 	"request" 	: "SELL",
 	"pID"		: "lightblue1",
 	"uID"		: "064b59356678759f689d759699227b7eb5583ff7b071882efee0dd58bb095b6d",
-        "gID"		: "2527d08629ae299a68a80e9342a8515a0e9d75ae02b49e315f0d8bef34ee3229"
+    "gID"		: "2527d08629ae299a68a80e9342a8515a0e9d75ae02b49e315f0d8bef34ee3229"
 	}
 
 Get out of jail free card ->
 
 	{
 	"uID"		: "064b59356678759f689d759699227b7eb5583ff7b071882efee0dd58bb095b6d",
-        "gID"		: "2527d08629ae299a68a80e9342a8515a0e9d75ae02b49e315f0d8bef34ee3229",
-        "request"	: "GOOJF"
+    "gID"		: "2527d08629ae299a68a80e9342a8515a0e9d75ae02b49e315f0d8bef34ee3229",
+    "request"	: "GOOJF"
 	}
 
 Pay to get out of jail ->
 
 	{
 	"uID"		: "064b59356678759f689d759699227b7eb5583ff7b071882efee0dd58bb095b6d",
-        "gID"		: "2527d08629ae299a68a80e9342a8515a0e9d75ae02b49e315f0d8bef34ee3229",
-        "request"	: "PGOOJ"
+    "gID"		: "2527d08629ae299a68a80e9342a8515a0e9d75ae02b49e315f0d8bef34ee3229",
+    "request"	: "PGOOJ"
 	}
 
 *trade not tested yet*
@@ -176,22 +176,22 @@ An auction is closed after 30 seconds, or if enough players leave the auction.
 Bid -> used to bid on the auctioned property
 
 	{  
-        "amount"          : 60,
-        "request"         : "BID",
-        "uID"             : "2906726542a7ea76ee49db0f2d66b61d6485391ae4c6ba646ce5a5050f82e6ae",
-        "gID"             : "5b56788eef91a5e1acaa898d9710690c7420b40a3f6f6d839cce2450aebddf0f"
+    "amount"          : 60,
+    "request"         : "BID",
+    "uID"             : "2906726542a7ea76ee49db0f2d66b61d6485391ae4c6ba646ce5a5050f82e6ae",
+    "gID"             : "5b56788eef91a5e1acaa898d9710690c7420b40a3f6f6d839cce2450aebddf0f"
 	}
 
 Out -> used to opt out an auction
 
 	{  
-        "request"         : "OUT",
-        "uID"             : "2906726542a7ea76ee49db0f2d66b61d6485391ae4c6ba646ce5a5050f82e6ae",
-        "gID"             : "5b56788eef91a5e1acaa898d9710690c7420b40a3f6f6d839cce2450aebddf0f"
+    "request"         : "OUT",
+    "uID"             : "2906726542a7ea76ee49db0f2d66b61d6485391ae4c6ba646ce5a5050f82e6ae",
+    "gID"             : "5b56788eef91a5e1acaa898d9710690c7420b40a3f6f6d839cce2450aebddf0f"
 	}
 
 
 
 
 
-To see how the response objects look like, go to https://github.com/JohnAODowd/BFS_Monopoly/tree/master/Server/tests
+*To see how the response objects look like, go to https://github.com/JohnAODowd/BFS_Monopoly/tree/master/Server/tests*
